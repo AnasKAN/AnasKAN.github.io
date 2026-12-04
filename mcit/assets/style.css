@@ -138,3 +138,13 @@ tr.exam td{background:#E7ECF3!important;font-weight:700}
 .folder-link span{color:var(--ink);font-size:14.5px}
 .folder-link b{color:var(--teal-dark);font-size:14.5px;white-space:nowrap}
 .folder-link:hover{background:#D3EEEC}
+
+/* ---------- Jump links + "coming soon" card ---------- */
+.jumpnav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.jumpnav span{color:var(--slate);font-size:13.5px;font-weight:600;align-self:center;margin-right:4px}
+.jumpnav a{background:var(--card);border:1px solid var(--line);color:var(--navy);text-decoration:none;
+  font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px}
+.jumpnav a:hover{background:#EDF1F6}
+.mat.soon{opacity:.75}
+.a-disabled{background:#EDF1F6;color:var(--slate);border:1px dashed var(--mist);cursor:default}
+.materials + .materials{margin-top:28px}

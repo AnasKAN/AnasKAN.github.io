@@ -7,6 +7,19 @@ You don't need any experience. Watching a few videos before Friday will just mak
 
 ---
 
+## 📚 Class materials
+
+**Class 1 · Python Programming Basics** (Friday, 4 December)
+- [Slides](https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-1/day1-python-basics.pdf)
+- Lab notebook: [Open in Colab](https://colab.research.google.com/github/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-1/day1-python-basics.ipynb) · [View on GitHub](https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-1/day1-python-basics.ipynb)
+
+**Class 2 · Data with Python: NumPy, pandas & Visualization** (Saturday, 5 December)
+- [Slides](https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-2/day2-numpy-pandas-viz.pdf)
+- Lab notebook: [Open in Colab](https://colab.research.google.com/github/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-2/day2-numpy-pandas-viz-lab.ipynb) · [View on GitHub](https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-1/class-2/day2-numpy-pandas-viz-lab.ipynb)
+- Homework (self-study, in the final exam): coming soon
+
+---
+
 ## 1. New to Python? Start here
 
 Week 1 is all about Python. If you've never coded before, try to cover the basics:
