@@ -148,3 +148,25 @@ tr.exam td{background:#E7ECF3!important;font-weight:700}
 .mat.soon{opacity:.75}
 .a-disabled{background:#EDF1F6;color:var(--slate);border:1px dashed var(--mist);cursor:default}
 .materials + .materials{margin-top:28px}
+
+/* ---------- Course Drive banner ---------- */
+.drive{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--navy);color:#fff;
+  border-radius:14px;padding:18px 20px;text-decoration:none;margin-bottom:28px;
+  box-shadow:0 8px 24px rgba(20,60,106,.18);transition:transform .15s ease}
+.drive:hover{transform:translateY(-2px)}
+.drive .dicon{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.12);
+  display:grid;place-items:center;font-size:24px}
+.drive .dtext{flex:1;min-width:220px}
+.drive .dtext b{display:block;font-size:17px}
+.drive .dtext span{color:#CFD9E6;font-size:14px}
+.drive .dbtn{background:var(--gold);color:var(--ink);font-weight:700;font-size:14px;padding:9px 14px;border-radius:9px;white-space:nowrap}
+
+/* ---------- Notice box (e.g. SciPy) ---------- */
+.notice{display:flex;gap:14px;align-items:flex-start;background:var(--goldsoft, #FCF3D6);border:1px solid #F1DC9B;
+  border-radius:12px;padding:18px 20px;margin-top:22px}
+.notice .ic{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);
+  display:grid;place-items:center;font-weight:800}
+.notice p{color:var(--ink);font-size:15px}
+.notice p + p{margin-top:8px}
+.notice a{color:var(--navy);font-weight:700}
+.notice code{background:#fff;border:1px solid #F1DC9B;border-radius:5px;padding:1px 6px;font-size:13.5px}
