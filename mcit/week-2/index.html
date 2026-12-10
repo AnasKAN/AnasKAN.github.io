@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Week 2 · Class 3 &amp; 4 · AI for High School Students</title>
-<meta name="description" content="Week 2 of AI for High School Students (KAUST Academy × MCIT, 2026): machine learning, linear regression slides, lab, playground and resources.">
+<meta name="description" content="Week 2 of AI for High School Students (KAUST Academy × MCIT, 2026): linear regression, classification, slides, labs, playground and resources.">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
   <div class="wrap hero">
     <div class="kicker">AI for High School Students · KAUST Academy × MCIT · 2026</div>
     <h1>Week 2</h1>
-    <div class="sub">Machine learning</div>
+    <div class="sub">Machine learning: regression &amp; classification</div>
     <div class="when">📅 <b>Fri 11 – Sat 12 December</b> · Classes 3–4</div>
     <div><div class="logos">
       <img src="../assets/kaust-academy-logo.png" alt="KAUST Academy">
@@ -36,7 +36,7 @@
   <nav class="jumpnav">
     <span>Jump to:</span>
     <a href="#class-3">Class 3 · Linear regression</a>
-    <!-- CLASS 4 JUMP LINK GOES HERE -->
+    <a href="#class-4">Class 4 · Classification</a>
     <a href="#learn-more">Learn more</a>
   </nav>
 
@@ -106,13 +106,59 @@
     </a>
   </section>
 
-  <!-- ============ CLASS 4 MATERIALS GO HERE ============ -->
+  <!-- ============ CLASS 4 MATERIALS ============ -->
+  <section class="materials" id="class-4">
+    <div class="head">
+      <span class="classtag">Class 4 materials</span>
+      <span style="color:var(--slate);font-size:14px;font-weight:600">Saturday, 12 December · 4:00 – 6:00 PM</span>
+    </div>
+    <h2>Class 4: Classification</h2>
+    <p class="lead">From numbers to yes/no answers: logistic regression and the sigmoid, cross-entropy (derived step by step),
+      how to judge a classifier with precision, recall and F1, feature engineering, and PCA.</p>
+
+    <div class="mat-grid">
+      <div class="mat">
+        <div class="icon" style="background:var(--orange)">PDF</div>
+        <div>
+          <h3>Slides</h3>
+          <p>Class 4 lecture slides</p>
+          <div class="links">
+            <a class="a-solid" href="https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-2/class-4/day4-classification.pdf" target="_blank" rel="noopener">View slides →</a>
+          </div>
+        </div>
+      </div>
+      <div class="mat">
+        <div class="icon" style="background:var(--teal)">IPYNB</div>
+        <div>
+          <h3>Lab notebook</h3>
+          <p>Every cell ready to run, with sliders</p>
+          <div class="links">
+            <a class="a-orange" href="https://colab.research.google.com/github/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-2/class-4/day4-classification-lab.ipynb" target="_blank" rel="noopener">Open in Colab ▶</a>
+            <a class="a-ghost" href="https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-2/class-4/day4-classification-lab.ipynb" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip">
+      <div class="ic">?</div>
+      <p><b>Try this in the lab:</b> open the 🎛️ <b>threshold slider</b> (section 6.8) and find the threshold that misses
+        <b>zero</b> cancers. How many false alarms does it cost? Then check your answer with the challenge in section 9.</p>
+    </div>
+
+    <a class="folder-link" href="https://github.com/AnasKAN/mcit-ai-high-school-stage-two/blob/main/week-2/class-4/" target="_blank" rel="noopener">
+      <span>📁 All Class 4 files on GitHub</span>
+      <b>week-2/class-4 →</b>
+    </a>
+  </section>
 
   <!-- ============ LEARN MORE ============ -->
   <section style="margin-top:56px" id="learn-more">
     <div class="label">Go deeper</div>
-    <h2>Learn more: linear regression</h2>
-    <p class="lead">Want to see it explained another way? These playlists cover the same ideas we did in Class 3:</p>
+    <h2>Learn more: regression &amp; classification</h2>
+    <p class="lead">Want to see it explained another way? These videos cover the same ideas we did in class.</p>
+
+    <div class="sub-h">Linear regression · Class 3</div>
     <div class="chips">
       <span class="chip">The model: w and b</span><span class="chip">Cost function</span><span class="chip">Gradient descent</span>
       <span class="chip">Learning rate</span><span class="chip">More features</span>
@@ -135,10 +181,32 @@
       </a>
     </div>
 
+    <div class="sub-h">Logistic regression · Class 4</div>
+    <div class="chips">
+      <span class="chip">Sigmoid</span><span class="chip">Probabilities</span><span class="chip">Threshold</span>
+      <span class="chip">Cross-entropy</span><span class="chip">Decision boundary</span>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=yIYKR4sgzI8" target="_blank" rel="noopener">
+        <span class="bar" style="background:var(--gold)"></span>
+        <span class="tag" style="background:var(--gold)">English</span>
+        <h3>Logistic regression video</h3>
+        <p>How a line plus a sigmoid turns into a yes/no classifier.</p>
+        <span class="go" style="color:#B98500">Watch on YouTube →</span>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=upr3OXOAV_A" target="_blank" rel="noopener">
+        <span class="bar" style="background:var(--lime)"></span>
+        <span class="tag" style="background:#8E9608">العربية · Arabic</span>
+        <h3>Logistic regression in Arabic</h3>
+        <p>The same ideas, explained in Arabic.</p>
+        <span class="go" style="color:#7A8107">Watch on YouTube →</span>
+      </a>
+    </div>
+
     <div class="tip">
       <div class="ic">?</div>
       <p><b>Stuck on the math?</b> Paste a slide or a cell from the lab into an AI and ask:
-        <em>“Explain this like I'm 15, with a small example.”</em> Then try it in the playground.</p>
+        <em>“Explain this like I'm 15, with a small example.”</em> Then try it in the playground or the lab sliders.</p>
     </div>
   </section>
 
